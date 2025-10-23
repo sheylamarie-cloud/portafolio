@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Escena del Crimen</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cinta amarilla cruzando la pantalla -->
+    <div class="crime-tape tape-1"></div>
+    <div class="crime-tape tape-2"></div>
+    <div class="crime-tape tape-3"></div>
+    
+    <!-- Manchas de sangre más notables -->
+    <div class="blood-stain stain-1"></div>
+    <div class="blood-stain stain-2"></div>
+    <div class="blood-stain stain-3"></div>
+    <div class="blood-stain stain-4"></div>
+    <div class="blood-stain stain-5"></div>
+    
+    <!-- Silueta humana -->
+    <div class="silhouette"></div>
+    
+    <div class="container">
+        <header>
+            <div class="tape">CONFIDENCIAL</div>
+            <div class="tape tape-2">NO DISTRIBUIR</div>
+            <h1>PORTAFOLIO INVESTIGACIÓN</h1>
+            <p>Archivos clasificados de proyectos desarrollados</p>
+        </header>
+
+        <div class="projects-grid" id="projectsGrid">
+            <!-- Los proyectos se cargarán dinámicamente con JavaScript -->
+        </div>
+
+        <div class="crime-scene" id="crimeScene" style="display: none;">
+            <button class="close-case" id="closeCase">CERRAR CASO</button>
+            <div class="case-header-left">
+                <h2 class="case-title" id="caseTitle">CASO 001</h2>
+                <div class="case-number" id="caseNumber">C-001</div>
+            </div>
+            
+            <div class="evidence-container">
+                <div class="evidence-item">
+                    <h4>DESCRIPCIÓN</h4>
+                    <p id="caseDescription">Descripción del caso...</p>
+                </div>
+                <div class="evidence-item">
+                    <h4>TECNOLOGÍAS</h4>
+                    <p id="caseTechnologies">HTML, CSS, JavaScript</p>
+                </div>
+                <div class="evidence-item">
+                    <h4>ESTADO</h4>
+                    <p id="caseStatus">RESUELTO</p>
+                </div>
+                <div class="evidence-item">
+                    <h4>UBICACIÓN</h4>
+                    <p id="caseLocation">proyectos/caso-001/</p>
+                </div>
+            </div>
+            
+            <div class="file-viewer">
+                <div class="hand-pointer" id="handPointer">🩸</div>
+                <iframe id="projectFrame" src="img/Destino-Page.png"></iframe>
+
+                <div class="hand-pointer" id="handPointer">🩸</div>
+                <iframe id="projectFrame" src="img/Card.png"></iframe>
+
+                <div class="hand-pointer" id="handPointer">🩸</div>
+                <iframe id="projectFrame" src="img/Netflix.png"></iframe>
+
+                <div class="hand-pointer" id="handPointer">🩸</div>
+                <iframe id="projectFrame" src="img/Hover.png"></iframe>
+
+                <div class="hand-pointer" id="handPointer">🩸</div>
+                <iframe id="projectFrame" src="img/Login.png"></iframe>
+
+                <div class="hand-pointer" id="handPointer">🩸</div>
+                <iframe id="projectFrame" src="img/Card-Desplazamiento.png"></iframe>
+
+                <div class="hand-pointer" id="handPointer">🩸</div>
+                <iframe id="projectFrame" src="img/Music.png"></iframe>
+
+                <div class="hand-pointer" id="handPointer">🩸</div>
+                <iframe id="projectFrame" src="img/Nike Page.png"></iframe>
+
+                 <div class="hand-pointer" id="handPointer">🩸</div>
+                <iframe id="projectFrame" src="img/Turismo.png"></iframe>
+
+                <div class="hand-pointer" id="handPointer">🩸</div>
+                <iframe id="projectFrame" src="img/Hover-Page.png"></iframe>
+            </div>
+            
+            <div class="evidence-tag tag-1">EVIDENCIA A</div>
+            <div class="evidence-tag tag-2">EVIDENCIA B</div>
+            <div class="blood-stain stain-6"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Archivo clasificado - División de Desarrollo - Sheyla Veloz &copy; 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
